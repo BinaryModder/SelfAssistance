@@ -3,10 +3,10 @@
 # =============================================================================
 
 # REQUIRED! Enter your Telegram ID (get from @userinfobot)
-ADMIN_ID = 1234567890
+ADMIN_ID = 1081800469
 
 # Bot usage mode: 'private' (owner only), 'free' (public with limits), 'pay' (monetized)
-TYPE_USAGE = 'private'
+TYPE_USAGE = 'free'
 
 # Daily credit allocation for pay and free mode users
 CREDITS_USER_DAILY = 500
